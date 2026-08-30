@@ -1,0 +1,30 @@
+# Entornos virtuales
+env/
+venv/
+.venv/
+ENV/
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# Variables de entorno
+.env
+.env.*
+
+# Flask / Django
+instance/
+*.sqlite3
+*.db
+media/
+staticfiles/
+
+# Editor
+.vscode/
+.idea/
+
+# Sistema
+.DS_Store
+Thumbs.db
